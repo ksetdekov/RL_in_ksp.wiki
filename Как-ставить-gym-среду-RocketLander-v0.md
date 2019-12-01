@@ -1,15 +1,15 @@
 * Ставим gym:<br>
-`pip install gym`
+`pip3 install gym`
 
 * Ставим box2d-py:  <br>
-`pip install box2d-py`
+`pip3 install box2d-py`
 
 * Клонируем репу с нужной средой (в соседнюю папку с этим проектом):<br>
 `git clone https://github.com/Jeetu95/Rocket_Lander_Gym.git`
 
 * Ставим все из склонированной папки:<br>
 `cd Rocket_Lander_Gym/`<br>
-`pip install .`
+`pip3 install .`
 
 ------- все --------
 
