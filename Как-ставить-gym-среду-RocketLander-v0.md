@@ -26,18 +26,18 @@
 
 
 `while True:`<br>
-    `env.render()`<br>
-    `action = env.action_space.sample()`<br>
-    `observation,reward,done,info =env.step(action)`<br>
+ `env.render()`<br>
+ `action = env.action_space.sample()`<br>
+ `observation,reward,done,info =env.step(action)`<br>
 
-    `if PRINT_DEBUG_MSG:`
-        `print("Action Taken  ",action)`
-        `print("Observation   ",observation)`
-        `print("Reward Gained ",reward)`
-        `print("Info          ",info,end='\n\n')`
+  `if PRINT_DEBUG_MSG:`
+  `print("Action Taken  ",action)`
+  `print("Observation   ",observation)`
+  `print("Reward Gained ",reward)`
+  `print("Info          ",info,end='\n\n')`
 
-    `if done:`
-        `print("Simulation done.")`
-        `break`
+  `if done:`
+   `print("Simulation done.")`
+   `break`
 `env.close()`
 
