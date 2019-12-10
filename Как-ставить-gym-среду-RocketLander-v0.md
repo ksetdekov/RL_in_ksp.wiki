@@ -14,10 +14,11 @@
 ------- все --------
 
 Код для проверки:
-
-`import gym`<br>
-`import gym.spaces`<br>
-`import rocket_lander_gym`<br>
+```python
+import gym<br>
+import gym.spaces<br>
+import rocket_lander_gym<br>
+```
 
 `env = gym.make('RocketLander-v0')`<br>
 `env.reset()`
