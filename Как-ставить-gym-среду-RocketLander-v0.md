@@ -15,16 +15,16 @@
 
 Код для проверки:
 ```python
-import gym<br>
-import gym.spaces<br>
-import rocket_lander_gym<br>
+import gym
+import gym.spaces
+import rocket_lander_gym
+
+
+env = gym.make('RocketLander-v0')
+env.reset()
+
+PRINT_DEBUG_MSG = True
 ```
-
-`env = gym.make('RocketLander-v0')`<br>
-`env.reset()`
-
-`PRINT_DEBUG_MSG = True`
-
 
 `while True:`<br>
  `env.render()`<br>
