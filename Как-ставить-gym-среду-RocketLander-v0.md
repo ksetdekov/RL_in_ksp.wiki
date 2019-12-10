@@ -24,13 +24,13 @@ env = gym.make('RocketLander-v0')
 env.reset()
 
 PRINT_DEBUG_MSG = True
+
+
+while True:
+    env.render()
+    action = env.action_space.sample()
+    observation,reward,done,info =env.step(action)
 ```
-
-`while True:`<br>
- `env.render()`<br>
- `action = env.action_space.sample()`<br>
- `observation,reward,done,info =env.step(action)`<br>
-
   `if PRINT_DEBUG_MSG:`
   `print("Action Taken  ",action)`
   `print("Observation   ",observation)`
