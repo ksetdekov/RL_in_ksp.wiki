@@ -29,8 +29,8 @@ https://git-scm.com/downloads
 * создать папку проекта в удобном месте, перейти туда в cmd, скачать репозиторий среды:
 `git clone https://github.com/Jeetu95/Rocket_Lander_Gym.git`
 
-* Ставим все из склонированной папки:
-`cd Rocket_Lander_Gym/`
+* Ставим все из склонированной папки:<br>
+`cd Rocket_Lander_Gym/`<br>
 `pip3 install .`
 
 ------- все --------
