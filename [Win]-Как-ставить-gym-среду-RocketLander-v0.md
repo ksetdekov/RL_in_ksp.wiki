@@ -3,8 +3,7 @@ https://www.python.org/ftp/python/3.8.0/python-3.8.0.exe
 
 * добавить python к path по инструкции:<br>
 https://projects.raspberrypi.org/en/projects/using-pip-on-windows/5 <br>
-Проверить, что сработало, для этого в сmd написать python, должна открыть python среда (слева строки '>>>>').
-Для выхода из среды 'exit()'
+Проверить, что сработало, для этого в сmd написать `python` и нажать enter, должна открыть python среда (слева строки '>>>>'). Для выхода из среды команда `exit()`
 
 * поставить gym, для этого в cmd
 'pip3 install bym'
