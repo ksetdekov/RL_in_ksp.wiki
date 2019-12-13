@@ -19,3 +19,17 @@ http://go.microsoft.com/fwlink/?LinkId=691126&fixForIE=.exe.
 
 * поставить box2d, для этого в cmd: <br>
 `pip3 install box2d-py`
+
+* поставить git:
+https://git-scm.com/downloads
+
+При установке расставить галочки для добавления к PATH и использования command prompt
+
+* создать папку проекта в удобном месте, перейти туда в cmd, скачать репозиторий среды:
+`git clone https://github.com/Jeetu95/Rocket_Lander_Gym.git`
+
+* Ставим все из склонированной папки:
+`cd Rocket_Lander_Gym/`
+`pip3 install .`
+
+------- все --------
