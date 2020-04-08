@@ -3,7 +3,7 @@ https://www.python.org/ftp/python/3.7.5/python-3.7.5.exe<br>
 На версии 3.8 gym среда RocketLander_v0 не работает.
 
 * Если пропустили при установке, добавить python к path по инструкции:<br>
-https://projects.raspberrypi.org/en/projects/using-pip-on-windows/5 <br>
+https://projects.raspberrypi.org/en/projects/using-pip-on-windows/4 <br>
 Проверить, что сработало, для этого в сmd написать `python` и нажать enter, должна открыться python среда (слева строки '>>>>'). Для выхода из среды команда `exit()`
 
 * поставить gym, для этого в cmd:<br>
