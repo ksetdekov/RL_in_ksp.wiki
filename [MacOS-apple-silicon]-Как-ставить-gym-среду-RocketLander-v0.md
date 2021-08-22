@@ -1,3 +1,4 @@
+В терминале последовательно:
 `brew install pyenv`<br>
 `brew install pipenv`<br>
 <br>
