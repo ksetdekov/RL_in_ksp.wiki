@@ -1,4 +1,4 @@
-В терминале последовательно:
+В терминале последовательно:<br>
 `brew install pyenv`<br>
 `brew install pipenv`<br>
 <br>
