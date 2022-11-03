@@ -1,5 +1,8 @@
 В терминале (в режиме эмуляции rosetta) последовательно:<br>
 
+Обновить/поставить Xcode:
+`xcode-select --install`<br>
+
 установить brew (https://brew.sh), далее:<br>
 `brew install pyenv`<br>
 `brew install pipenv`<br>
